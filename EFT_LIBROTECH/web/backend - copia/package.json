@@ -1,0 +1,1 @@
+{"name":"librotech-eft","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},"dependencies":{"dotenv":"^16.4.7","express":"^4.21.2","mongodb":"^6.12.0","oracledb":"^6.10.0"}}

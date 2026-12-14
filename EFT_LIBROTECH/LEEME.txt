@@ -1,0 +1,6 @@
+1. Respaldar archivos y bases. Ejecutar oracle/04_sincronizacion.sql una sola vez con F5 en LIBROTECH, XEPDB1.
+2. Detener Node con Ctrl+C. Reemplazar web/index.html y web/backend/server.js en C:\xampp\htdocs\web. Conservar .env y node_modules.
+3. cd C:\xampp\htdocs\web\backend ; node server.js
+4. Abrir http://127.0.0.1:3000/ y Ctrl+F5. Oracle PL/SQL > Sincronizar ahora.
+5. Consultar SELECT * FROM LT_SYNC_RESUMEN; en SQL Developer.
+Replica manual unidireccional, reemplaza solo las tablas LT_SYNC_ en una transaccion Oracle. No editar datos durante la copia: MongoDB standalone no proporciona snapshot multi-coleccion. No sincroniza auditoria ni modifica tablas EP1/EP2. No se ha probado con servidores reales.
