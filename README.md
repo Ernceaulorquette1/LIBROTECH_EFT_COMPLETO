@@ -21,7 +21,8 @@ LIBROTECH_EFT.sql                  Script SQL completo del proyecto
 Evidencia de base de datos.docx    Evidencias de ejecución
 EFT_LIBROTECH/
 ├── LIBROTECH_EFT_Informe.docx         Informe final
-├── LIBROTECH_EFT_Presentacion.pptx    Presentación
+├── LIBROTECH_EFT_Presentacion.pptx    Presentación anterior
+├── LIBROTECH_EFT_Presentacion_Final.pptx  Presentación final con evidencias (19 diapositivas)
 ├── LEEME.txt                          Pasos rápidos de sincronización
 ├── oracle/
 │   ├── 01_modelo_nuevo.sql            Tablas base (solo si el esquema está vacío)
@@ -105,6 +106,8 @@ EFT_LIBROTECH/
 ---
 
 ## 🎤 Guía para la presentación
+
+Archivo: `EFT_LIBROTECH/LIBROTECH_EFT_Presentacion_Final.pptx` (cada diapositiva trae notas del orador).
 
 1. **Problema:** una librería online necesita gestionar clientes, catálogo, pedidos y pagos.
 2. **Solución:** arquitectura híbrida con Oracle (relacional + PL/SQL) y MongoDB (documentos).
